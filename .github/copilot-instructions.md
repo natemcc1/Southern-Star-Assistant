@@ -1,0 +1,4 @@
+- This project is a Next.js application using React, TypeScript, and Tailwind CSS.
+- Main page entry is `app/stage.tsx`.
+- Reusable components are stored in the `components` folder.
+- Ensure the app builds successfully with `npm run build`.
